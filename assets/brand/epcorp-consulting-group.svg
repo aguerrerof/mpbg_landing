@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9e6d2b" />
+      <stop offset="50%" stop-color="#b8843b" />
+      <stop offset="100%" stop-color="#c99649" />
+    </linearGradient>
+
+    
+    <linearGradient id="darkGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1a1a1a" />
+      <stop offset="50%" stop-color="#050505" />
+      <stop offset="100%" stop-color="#000000" />
+    </linearGradient>
+
+    
+    <mask id="logoCutouts">
+      
+      <rect width="512" height="512" fill="white" />
+
+      
+      <path d="M 256 150 
+               L 234 198 
+               L 242 224 
+               L 270 224 
+               L 278 198 Z" fill="black" />
+      
+      <rect x="254.2" y="150" width="3.6" height="45" fill="white" />
+      <circle cx="256" cy="197" r="6.5" fill="white" />
+
+      
+      <rect x="241" y="232" width="30" height="145" fill="black" />
+      
+      <rect x="246" y="242" width="4.5" height="125" fill="white" />
+
+      
+      <path d="M 182 192 
+               Q 215 196 244 182 
+               L 268 182 
+               Q 297 196 330 192" fill="none" stroke="black" stroke-width="6.5" stroke-linecap="round" />
+
+      
+      <circle cx="182" cy="192" r="5.5" fill="black" />
+      <path d="M 182 195 L 155 256 M 182 195 L 209 256" stroke="black" stroke-width="4" />
+      <path d="M 153 256 L 211 256 A 29 24 0 0 1 153 256 Z" fill="black" />
+
+      
+      <circle cx="330" cy="192" r="5.5" fill="black" />
+      <path d="M 330 195 L 303 256 M 330 195 L 357 256" stroke="black" stroke-width="4" />
+      <path d="M 301 256 L 359 256 A 29 24 0 0 1 301 256 Z" fill="black" />
+    </mask>
+  </defs>
+
+  
+  <g mask="url(#logoCutouts)">
+    
+    <path d="M 215 142 
+             L 156 168 
+             Q 145 173 145 186 
+             L 145 352 
+             Q 145 365 156 370 
+             L 215 396 Z" fill="url(#darkGrad)" />
+
+    
+    <path d="M 223 102 
+             L 289 128 
+             L 289 332 
+             L 223 364 Z" fill="url(#goldGrad)" />
+
+    
+    <path d="M 297 142 
+             L 356 168 
+             Q 367 173 367 186 
+             L 367 352 
+             Q 367 365 356 370 
+             L 297 396 Z" fill="url(#darkGrad)" />
+  </g>
+</svg>

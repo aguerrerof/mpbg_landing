@@ -5,8 +5,9 @@ const SUPPORTED_LOCALES = ['es', 'en'];
 const translations = {
   es: {
     meta: {
-      title: 'MPBG Consulting | Consultoría Tecnológica, Desarrollo de Software & Staff Augmentation',
-      description: 'Líderes en consultoría tecnológica B2B y B2C, arquitectura de software, desarrollo a medida, automatización y staff augmentation. Equipo de +30 consultores multidisciplinarios.',
+      title: 'MPBG Consulting | Consultoría, software a medida y equipos IT',
+      description: 'Ayudamos a empresas con consultoría tecnológica, software a medida, mantenimiento y mejora de sistemas existentes y refuerzo de equipos IT.',
+      socialDescription: 'Consultoría tecnológica, software a medida, mejora de sistemas existentes y refuerzo de equipos IT para empresas.',
       keywords: 'consultoria tecnologica, desarrollo de software, staff augmentation, arquitectura de software, laravel, python, microservicios, n8n automatizacion, sercop, mpbg consulting'
     },
     locale: {
@@ -14,33 +15,68 @@ const translations = {
       enLabel: 'Inglés'
     },
     nav: {
-      services: 'Servicios',
-      stack: 'Tecnologías & Capacidades',
-      caseStudy: 'Caso de Éxito',
+      services: 'Qué hacemos',
+      stack: 'Capacidades',
+      caseStudy: 'Experiencia',
       schedule: 'Agendar',
       menu: 'Abrir menú'
     },
    hero: {
-      badge: 'Primera asesoría gratuita',
-      title: 'Consultoría Tecnológica, Desarrollo de Software & Staff Augmentation',
-      description: 'Resolvemos la complejidad operativa e infraestructura de tu empresa o aplicación, adaptándonos perfectamente a lo que tus requerimientos exigen para acelerar el éxito de tus productos digitales.',
-      primaryCta: 'Agendar consultoría gratuita (Videollamada)'
+      badge: 'Acompañamos decisiones tecnológicas de negocio',
+      title: 'Consultoría, software a medida y equipos IT para tu empresa',
+      description: 'Te ayudamos a tomar mejores decisiones tecnológicas, crear herramientas a la medida de tu operación y mejorar los sistemas que ya usas. Hablamos de objetivos, tiempos y resultados en el lenguaje de tu negocio.',
+      primaryCta: 'Agenda una primera conversación sin costo'
     },
     skills: {
-      tag: 'Infografía de Capacidades & Stack Empresarial',
-      title: 'Ecosistema técnico que impulsa al equipo detrás de MPBG',
-      desc: 'Infografía corporativa interactiva con el stack tecnológico de nuestros 30 consultores especialistas.',
+      tag: 'Lo que sabemos hacer',
+      title: 'Capacidades técnicas para resolver retos de negocio',
+      desc: 'Combinamos experiencia en desarrollo, infraestructura, datos, automatización e inteligencia artificial para hacer que la tecnología funcione para tu empresa.',
       backend: { title: 'Backend' },
       frontend: { title: 'Frontend & Móvil' },
       db: { title: 'Bases de Datos' },
       cloud: { title: 'Cloud & DevOps' },
-      auto: { title: 'Automatización & ERP' },
+      auto: {
+        title: 'Automatización, ERP y pagos',
+        payments: 'Experiencia implementando más de dos pasarelas de pago, entre ellas Pagoplux y Nuvei.'
+      },
       ai: { title: 'IA Generativa & Modelos' }
     },
     case: {
       badge: '✨ Caso de Éxito Real',
       title: 'Caso de éxito: Sniffy - Transformación de una operación logística en una plataforma escalable.',
-      desc: 'En MPBG Consulting transformamos una operación logística compleja en una infraestructura de alto rendimiento. Sniffy necesitaba mayor velocidad, control operativo centralizado y una base lista para crecer.'
+      desc: 'En MPBG Consulting mejoramos la operación logística de Sniffy con más velocidad, control centralizado y una base lista para crecer. Implementamos la pasarela de pagos Pagoplux y tenemos experiencia integrando más de dos pasarelas, incluidas Pagoplux y Nuvei.',
+      payments: 'Implementación de Pagoplux y experiencia con más de dos pasarelas de pago, incluidas Nuvei y otras.',
+      manualTasks: 'Reducción de tareas manuales',
+      traceability: 'Trazabilidad y control total',
+      delivery1: 'Migración de Firestore a PostgreSQL',
+      delivery2: 'Integración con empresas de mensajería',
+      delivery3: 'Panel de operación y auditoría interna',
+      cta: 'Conversemos sobre tu operación →'
+    },
+    experience: {
+      teaserTag: 'Experiencia con IA · EPCORP',
+      teaserTitle: 'Claude para el trabajo de todos los días',
+      teaserDesc: 'Capacitación práctica, Claude Skills y asesoría para implementar herramientas de IA.',
+      teaserCta: 'Ver la experiencia completa →',
+      aiLabel: 'IA en el trabajo',
+      stepTraining: 'Aprender',
+      stepSkills: 'Practicar',
+      stepAdoption: 'Aplicar'
+    },
+    experiencePage: {
+      meta: {
+        title: 'Experiencias de consultoría y desarrollo | MPBG Consulting',
+        description: 'Conoce experiencias de MPBG Consulting: consultoría de IA para EPCORP y mejora de la operación logística de Sniffy con integración de Pagoplux.',
+        socialDescription: 'Consultoría tecnológica, adopción de IA, desarrollo de software e integración de pagos para operaciones reales.',
+        keywords: 'casos de éxito, consultoría tecnológica, integración Pagoplux, EPCORP, Sniffy, staff augmentation'
+      },
+      eyebrow: 'Experiencia MPBG',
+      title: 'Tecnología aplicada a retos reales',
+      intro: 'Acompañamos a nuestros clientes con asesoría, formación y soluciones que mejoran su forma de trabajar.',
+      ctaTitle: '¿Tienes un reto parecido?',
+      ctaDesc: 'Conversemos sobre lo que tu empresa necesita resolver.',
+      cta: 'Agendar una conversación',
+      back: 'Volver a servicios'
     },
     contact: {
       sub: 'Proceso de Admisión Técnica',
@@ -69,30 +105,54 @@ const translations = {
     direct: {
       title: '¿Prefieres contacto directo?'
     },
+    epcorp: {
+      eyebrow: 'Consultoría de IA · EPCORP',
+      title: 'Claude para el trabajo de todos los días',
+      clientIntro: 'Acompañamos a',
+      clientOutro: 'a llevar la inteligencia artificial a su trabajo diario.',
+      aiLabel: 'IA aplicada al trabajo',
+      trainingTitle: 'Capacitación práctica',
+      trainingDesc: 'Claude y modelos de lenguaje aplicados a tareas cotidianas.',
+      skillsTitle: 'Claude Skills',
+      skillsDesc: 'Guías reutilizables para hacer tareas frecuentes más consistentes.',
+      platformTitle: 'Asesoría e implementación',
+      platformDesc: 'Levantamiento de información y asesoría para implementar una plataforma que permite buscar y analizar documentos de trabajo.'
+    },
     services: {
-      tag: 'Soluciones de Alto Impacto',
-      title: 'Soluciones reales para problemas de negocio reales',
+      tag: 'Cómo ayudamos a tu empresa',
+      title: 'Apoyo tecnológico para cada etapa del negocio',
+      intro: 'Elegimos el camino junto a tu equipo, según el reto, el contexto y las prioridades de la empresa.',
       consulting: {
-        title: 'Consultoría Estratégica & Optimización Cloud',
-        painPoint: '¿Costos operativos en la nube descontrolados, lentitud en los sistemas o plataformas difíciles de escalar?',
-        description: 'Diagnosticamos tu infraestructura, reducimos costos innecesarios y diseñamos bases sólidas para garantizar la continuidad y velocidad de tu empresa.'
+        label: '01 · Claridad',
+        title: 'Consultoría tecnológica',
+        painPoint: '¿Necesitas claridad para decidir qué hacer con la tecnología de tu empresa?',
+        description: 'Revisamos tus necesidades y opciones para que puedas priorizar inversiones, reducir riesgos y definir un plan claro.'
       },
       software: {
-        title: 'Desarrollo a Medida & Automatización',
-        painPoint: '¿Procesos manuales repetitivos, sistemas desconectados o falta de visibilidad operativa en tiempo real?',
-        description: 'Construimos plataformas a medida y conectamos tus sistemas clave (ERP, logísticos y comerciales) mediante flujos automatizados que eliminan errores y horas de trabajo manual.'
+        label: '02 · Creación',
+        title: 'Software hecho para tu operación',
+        painPoint: '¿Tus herramientas actuales no se ajustan a cómo trabaja tu empresa?',
+        description: 'Creamos herramientas digitales ajustadas a la forma en que trabaja tu empresa y a los problemas que necesita resolver.'
+      },
+      legacy: {
+        label: '03 · Continuidad',
+        title: 'Mejora de sistemas existentes',
+        painPoint: '¿Dependes de un sistema antiguo que sigue siendo importante para el negocio?',
+        description: 'Mantenemos y renovamos sistemas importantes para tu negocio, incluso si llevan años en uso, para que sigan siendo útiles y confiables.'
       },
       staff: {
-        title: 'Refuerzo de Equipos (Staff Augmentation)',
-        painPoint: '¿Faltan consultores especializados o líderes técnicos calificados para cumplir con los plazos de entrega del negocio?',
-        description: 'Integramos de forma inmediata consultores experimentados a tus células de trabajo internas, asegurando entregas puntuales y altos estándares de calidad.'
+        label: '04 · Capacidad',
+        title: 'Refuerzo para tu equipo (staff augmentation)',
+        painPoint: '¿Necesitas más capacidad o conocimientos especializados por un tiempo?',
+        description: 'Sumamos especialistas a tu equipo por el tiempo que el proyecto requiera, integrados a tus prioridades y forma de trabajo.'
       }
     }
   },
   en: {
     meta: {
-      title: 'MPBG Consulting | Tech Consulting, Software Development & Staff Augmentation',
-      description: 'Leaders in B2B and B2C tech consulting, software architecture, custom development, automation, and staff augmentation. Team of 30+ multidisciplinary consultants.',
+      title: 'MPBG Consulting | Technology consulting, custom software and IT teams',
+      description: 'We help businesses with technology consulting, custom software, maintenance and improvement of existing systems, and IT team augmentation.',
+      socialDescription: 'Technology consulting, custom software, improvement of existing systems, and IT team augmentation for businesses.',
       keywords: 'tech consulting, software development, staff augmentation, software architecture, devops, laravel, python, microservices, n8n automation, mpbg consulting'
     },
     locale: {
@@ -100,33 +160,68 @@ const translations = {
       enLabel: 'English'
     },
     nav: {
-      services: 'Services',
-      stack: 'Technologies & Capabilities',
-      caseStudy: 'Case Study',
+      services: 'What we do',
+      stack: 'Capabilities',
+      caseStudy: 'Experience',
       schedule: 'Book',
       menu: 'Open menu'
     },
     hero: {
-      badge: '✨ 30+ Multidisciplinary Consultants · First free consultation',
-      title: 'Technology Consulting, Software Development & Staff Augmentation',
-      description: 'We streamline operational complexity and tech infrastructure for your business or app. We offer 30+ multidisciplinary consultants specializing in cloud architecture, custom software, and team augmentation to accelerate your digital growth.',
-      primaryCta: 'Book Free Consultation (Video Call)'
+      badge: 'Technology guidance for business decisions',
+      title: 'Consulting, custom software and IT teams for your business',
+      description: 'We help you make better technology decisions, build tools that fit your operations, and improve the systems you already use. We discuss goals, timing, and outcomes in business terms.',
+      primaryCta: 'Book a free introductory call'
     },
     skills: {
-      tag: 'Capabilities Infographic & Stack',
-      title: 'Technical ecosystem powering the team behind MPBG',
-      desc: 'Interactive corporate infographic displaying the stack of our 30 specialist consultants.',
+      tag: 'What we know how to do',
+      title: 'Technical capabilities for business challenges',
+      desc: 'We combine experience in software, infrastructure, data, automation, and AI to make technology work for your business.',
       backend: { title: 'Backend' },
       frontend: { title: 'Frontend & Mobile' },
       db: { title: 'Databases' },
       cloud: { title: 'Cloud & DevOps' },
-      auto: { title: 'Automation & ERP' },
+      auto: {
+        title: 'Automation, ERP & payments',
+        payments: 'Experience implementing more than two payment gateways, including Pagoplux and Nuvei.'
+      },
       ai: { title: 'Generative AI & Models' }
     },
     case: {
       badge: '✨ Real Case Study',
       title: 'Case study: Sniffy - Transforming a logistics operation into a scalable platform.',
-      desc: 'At MPBG Consulting we transformed a complex logistics operation into a high-performance infrastructure. Sniffy needed faster processing, centralized operational control, and a scalable foundation.'
+      desc: 'At MPBG Consulting we improved Sniffy’s logistics operations with faster workflows, centralized control, and a foundation for growth. We implemented the Pagoplux payment gateway and have experience integrating more than two gateways, including Pagoplux and Nuvei.',
+      payments: 'Pagoplux implementation and experience with more than two payment gateways, including Nuvei and others.',
+      manualTasks: 'Reduction in manual tasks',
+      traceability: 'End-to-end traceability and control',
+      delivery1: 'Migration from Firestore to PostgreSQL',
+      delivery2: 'Integration with courier services',
+      delivery3: 'Operations dashboard and internal audit',
+      cta: 'Let’s discuss your operations →'
+    },
+    experience: {
+      teaserTag: 'AI consulting · EPCORP',
+      teaserTitle: 'Claude for everyday work',
+      teaserDesc: 'Practical training, Claude Skills, and guidance to implement AI tools.',
+      teaserCta: 'See the full experience →',
+      aiLabel: 'AI at work',
+      stepTraining: 'Learn',
+      stepSkills: 'Practice',
+      stepAdoption: 'Apply'
+    },
+    experiencePage: {
+      meta: {
+        title: 'Consulting and software project experience | MPBG Consulting',
+        description: 'Explore MPBG Consulting work: AI consulting for EPCORP and logistics operations improvement for Sniffy, including Pagoplux payment integration.',
+        socialDescription: 'Technology consulting, AI adoption, software development, and payment integrations for real business operations.',
+        keywords: 'case studies, technology consulting, Pagoplux integration, EPCORP, Sniffy, staff augmentation'
+      },
+      eyebrow: 'MPBG experience',
+      title: 'Technology applied to real challenges',
+      intro: 'We support clients with advice, training, and solutions that improve the way they work.',
+      ctaTitle: 'Facing a similar challenge?',
+      ctaDesc: 'Let’s discuss what your business needs to solve.',
+      cta: 'Schedule a conversation',
+      back: 'Back to services'
     },
     contact: {
       sub: 'Technical Admission Process',
@@ -155,23 +250,46 @@ const translations = {
     direct: {
       title: 'Prefer direct contact?'
     },
+    epcorp: {
+      eyebrow: 'AI consulting · EPCORP',
+      title: 'Claude for everyday work',
+      clientIntro: 'We supported',
+      clientOutro: 'in bringing AI into everyday work.',
+      aiLabel: 'AI applied to work',
+      trainingTitle: 'Practical training',
+      trainingDesc: 'Claude and language models applied to everyday tasks.',
+      skillsTitle: 'Claude Skills',
+      skillsDesc: 'Reusable guides that make recurring tasks more consistent.',
+      platformTitle: 'Advisory and implementation',
+      platformDesc: 'Information gathering and guidance to implement a platform for searching and analyzing work documents.'
+    },
     services: {
-      tag: 'High-Impact Solutions',
-      title: 'Real solutions for real business challenges',
+      tag: 'How we help your business',
+      title: 'Technology support for every stage of business',
+      intro: 'We choose the path with your team, based on the challenge, context, and business priorities.',
       consulting: {
-        title: 'Strategic Consulting & Cloud Optimization',
-        painPoint: 'Uncontrolled cloud operating costs, slow systems, or platforms hard to scale?',
-        description: 'We diagnose your infrastructure, reduce unnecessary costs, and build solid foundations to ensure continuity and speed.'
+        label: '01 · Clarity',
+        title: 'Technology consulting',
+        painPoint: 'Need clarity on what to do with your company’s technology?',
+        description: 'We review your needs and options so you can prioritize investments, reduce risks, and define a clear plan.'
       },
       software: {
-        title: 'Custom Development & Automation',
-        painPoint: 'Repetitive manual processes, disconnected systems, or lack of real-time operational visibility?',
-        description: 'We build custom platforms and connect your core systems (ERP, logistics, and sales) through automated workflows that eliminate manual work hours.'
+        label: '02 · Creation',
+        title: 'Software built for your operations',
+        painPoint: 'Do your current tools fail to fit the way your company works?',
+        description: 'We build digital tools tailored to the way your company works and the problems it needs to solve.'
+      },
+      legacy: {
+        label: '03 · Continuity',
+        title: 'Improve existing systems',
+        painPoint: 'Do you rely on an older system that remains important to your business?',
+        description: 'We maintain and update important business systems, even those used for years, so they remain useful and dependable.'
       },
       staff: {
-        title: 'Team Augmentation (Staff Augmentation)',
-        painPoint: 'Missing specialized consultants or qualified leads to meet business delivery deadlines?',
-        description: 'We immediately integrate experienced consultants into your internal squads, ensuring timely deliveries and high quality standards.'
+        label: '04 · Capacity',
+        title: 'Extra support for your team (staff augmentation)',
+        painPoint: 'Do you need more capacity or specialized skills for a while?',
+        description: 'We add specialists to your team for as long as the project requires, aligned with your priorities and ways of working.'
       }
     }
   }
@@ -215,11 +333,21 @@ const updateLanguageButtons = locale => {
 };
 
 const renderLocalizedContent = locale => {
-  const meta = translations[locale]?.meta;
+  const meta = document.body?.dataset.page === 'experiences'
+    ? translations[locale]?.experiencePage?.meta
+    : translations[locale]?.meta;
   if (meta) {
     document.title = meta.title;
     const descEl = document.querySelector('meta[name="description"]');
     if (descEl) descEl.setAttribute('content', meta.description);
+    ['meta[property="og:description"]', 'meta[name="twitter:description"]'].forEach(selector => {
+      const socialDescription = document.querySelector(selector);
+      if (socialDescription) socialDescription.setAttribute('content', meta.socialDescription || meta.description);
+    });
+    ['meta[property="og:title"]', 'meta[name="twitter:title"]'].forEach(selector => {
+      const socialTitle = document.querySelector(selector);
+      if (socialTitle) socialTitle.setAttribute('content', meta.title);
+    });
     const keywordsEl = document.querySelector('meta[name="keywords"]');
     if (keywordsEl) keywordsEl.setAttribute('content', meta.keywords);
   }

@@ -1,31 +1,41 @@
 # MPBG Consulting
 
-> Consultoría técnica, desarrollo de software B2B y Staff Augmentation. Ponemos a disposición un equipo de más de 30 consultores multidisciplinarios expertos en múltiples lenguajes, herramientas y una gran variedad de proyectos tecnológicos. Ofrecemos consultoría estratégica con primera sesión gratuita vía videollamada, desarrollo a medida, automatización con n8n y dominio completo del stack corporativo moderno.
+> MPBG Consulting es una consultora IT que ayuda a empresas con consultoría tecnológica, desarrollo de software a medida, mantenimiento y mejora de sistemas existentes, y refuerzo temporal de equipos IT.
 
-## Canales Oficiales y Contacto
+## Sitio oficial
 
-- Sitio Web Oficial: [https://mpbg.ec](https://mpbg.ec)[cite: 13]
-- Agendar Videollamada Gratuita: [https://mpbg.ec/#contacto](https://mpbg.ec/#contacto)[cite: 13]
-- Correo Electrónico Corporativo: info@mpbg.ec[cite: 13]
-- LinkedIn Corporativo: [https://www.linkedin.com/company/mpbg-consulting](https://www.linkedin.com/company/mpbg-consulting)[cite: 13]
-- Instagram: [https://www.instagram.com/mpbg_consulting](https://www.instagram.com/mpbg_consulting)[cite: 13]
+- Inicio: https://mpbg.ec/
+- Servicios y capacidades técnicas: https://mpbg.ec/#servicios
+- Capacidades técnicas: https://mpbg.ec/#skills
+- Experiencias de clientes: https://mpbg.ec/experiencias
+- Contacto y agenda: https://mpbg.ec/#contacto
+- Correo: info@mpbg.ec
+- LinkedIn: https://www.linkedin.com/company/mpbg-consulting
+- Instagram: https://www.instagram.com/mpbg_consulting
 
-## Servicios y Soluciones B2B
+## Qué hace MPBG
 
-1. [Consultoría Estratégica & Cloud](https://mpbg.ec/#servicios): Diagnóstico operativo, reducción de costos en la nube y optimización de infraestructura[cite: 13].
-2. [Desarrollo a Medida & Automatización](https://mpbg.ec/#servicios): Creación de plataformas escalables y flujos automatizados con n8n y RPA para eliminar tareas manuales[cite: 13].
-3. [Staff Augmentation IT](https://mpbg.ec/#servicios): Integración inmediata de consultores multidisciplinarios directamente en tus equipos de desarrollo[cite: 13].
-4. [Primera Consultoría Gratuita](https://mpbg.ec/#contacto): Videollamada de 30 minutos sin compromiso para evaluar requerimientos técnicos[cite: 13].
+- Consultoría tecnológica: ayuda a empresas a entender sus necesidades, evaluar opciones, priorizar inversiones y definir próximos pasos.
+- Desarrollo de software a medida: creación de herramientas digitales ajustadas a la operación y objetivos de cada empresa.
+- Mantenimiento y mejora de sistemas: actualización y soporte de software existente para que los sistemas importantes para el negocio sigan siendo útiles y confiables.
+- Refuerzo temporal de equipos IT (staff augmentation): incorporación de especialistas a equipos de cliente según las necesidades y duración del proyecto.
 
-## Stack Tecnológico y Skills Multidisciplinarias
+## Capacidades técnicas
 
-- Backend & APIs: Laravel, Symfony, Python (Django/FastAPI), Java Spring Boot, C# / .NET Core, Node.js (NestJS), APIs REST/SOAP.
-- Frontend & Móvil: React.js, Next.js, Angular, Vue.js, Flutter (iOS/Android), Tailwind CSS.
-- Bases de Datos & Almacenamiento: PostgreSQL, MySQL, MariaDB, SQL Server, Oracle, MongoDB, Redis, RabbitMQ.
-- Cloud, DevOps & Infraestructura: Amazon AWS (EC2, S3), Google Cloud (GCP), Docker, Kubernetes, GitHub Actions (CI/CD), Terraform.
-- Automatización & ERP: n8n Workflows, RPA, SAP Business One, Shopify, WooCommerce, Microsoft Power BI.
-- IA Generativa & Modelos: Arquitectura RAG, LLMs, Pipelines de Machine Learning y Visión por Computador.
+- Backend y APIs: Laravel, Symfony, Python (Django/FastAPI), Java Spring Boot, C#/.NET, Node.js/NestJS.
+- Frontend y móvil: React, Next.js, Angular, Vue, Flutter y Tailwind CSS.
+- Datos: PostgreSQL, MySQL, MariaDB, SQL Server, Oracle, MongoDB, Redis y RabbitMQ.
+- Cloud y DevOps: AWS, Google Cloud, Docker, Kubernetes y GitHub Actions.
+- Automatización y negocio: n8n, RPA, SAP Business One, Shopify, WooCommerce y Power BI.
+- Inteligencia artificial: modelos de lenguaje (LLM), arquitectura RAG, aprendizaje automático y visión por computador.
+- Pagos: experiencia implementando más de dos pasarelas, incluidas Pagoplux y Nuvei.
 
-## Casos de Éxito Destacados
+## Experiencias
 
-- [Sniffy - Modernización Logística](https://mpbg.ec/#caso-de-exito): Reingeniería y automatización operativa con reducción del 70% de tareas manuales y trazabilidad end-to-end en tiempo real[cite: 13].
+- EPCORP — consultoría tecnológica para capacitar al equipo en el uso cotidiano de modelos de lenguaje como Claude, orientar la creación y uso de Claude Skills, y asesorar en el levantamiento de información e implementación de una plataforma externa de IA para trabajo profesional. La experiencia se describe sin nombrar la plataforma.
+- Sniffy — mejora de una operación logística con automatización, mayor control y trazabilidad. El trabajo reporta una reducción del 70% en tareas manuales e incluyó la implementación de la pasarela de pagos Pagoplux. La experiencia de MPBG incluye más de dos pasarelas, entre ellas Pagoplux y Nuvei.
+
+## Contacto
+
+- Agenda una conversación: https://mpbg.ec/#contacto
+- Correo: info@mpbg.ec

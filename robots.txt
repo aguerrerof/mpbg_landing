@@ -1,5 +1,30 @@
+# Acceso a la web pública para buscadores.
 User-agent: *
 Allow: /
 
-# Sitemap corporativo oficial
-Sitemap: https://mpbg.ec/sitemap.xml[cite: 14]
+# Google Search e imágenes.
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+# Buscadores con respuestas basadas en IA.
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+# Estos controles son independientes de la indexación en buscadores.
+# Se permite la indexación en Search; se excluyen GPTBot y Google-Extended, que tienen controles de uso de contenido para productos de IA.
+User-agent: GPTBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+Sitemap: https://mpbg.ec/sitemap.xml
